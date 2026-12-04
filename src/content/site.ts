@@ -24,6 +24,12 @@ export const navLinks = [
 
 export const contactLink = { to: '/contact-us/', label: 'Contact Us' }
 
+/** GoHighLevel client portal, where invited clients sign in */
+export const portalLink = {
+  href: 'https://portal.thediadem.ca/',
+  label: 'Login',
+}
+
 /** The one label used for every "book a consultation" button on the site */
 export const bookingCta = 'Book a Free Consultation'
 
