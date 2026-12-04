@@ -1,4 +1,4 @@
-import { Menu, X } from 'lucide-react'
+import { LogIn, Menu, X } from 'lucide-react'
 import {
   AnimatePresence,
   m,
@@ -8,7 +8,7 @@ import {
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { getPost } from '../content/blog'
-import { bookingCta, contactLink, navLinks } from '../content/site'
+import { contactLink, navLinks, portalLink } from '../content/site'
 import { easeOutExpo } from '../lib/motion'
 import Logo from './Logo'
 
@@ -108,9 +108,13 @@ export default function Header() {
           })}
         </nav>
 
-        <Link to={contactLink.to} className="btn-primary hidden lg:inline-flex">
-          {bookingCta}
-        </Link>
+        <a
+          href={portalLink.href}
+          className="btn-primary hidden px-5 py-2 tracking-wider text-teal-900 uppercase lg:inline-flex"
+        >
+          {portalLink.label}
+          <LogIn size={16} />
+        </a>
 
         <button
           type="button"
@@ -157,6 +161,19 @@ export default function Header() {
                   </NavLink>
                 </m.div>
               ))}
+              <m.div
+                initial={{ opacity: 0, x: -16 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.05 * (navLinks.length + 1) }}
+              >
+                <a
+                  href={portalLink.href}
+                  className="flex items-center gap-2 rounded-xl px-4 py-3 font-semibold tracking-wider text-teal-900 uppercase"
+                >
+                  {portalLink.label}
+                  <LogIn size={18} />
+                </a>
+              </m.div>
             </div>
           </m.nav>
         )}
