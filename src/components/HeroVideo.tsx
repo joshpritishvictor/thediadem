@@ -50,6 +50,20 @@ export default function HeroVideo() {
     }
     document.addEventListener('visibilitychange', onVisible)
 
+    // Coming back with the browser's back button (e.g. from the client
+    // portal) restores the page from the back/forward cache: React does not
+    // re-run this effect and the video stays frozen. Chrome even reports it as
+    // playing (`paused` is false) while the frame never moves, so always
+    // pause and play again to wake the media pipeline up
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (!event.persisted) return
+      video.pause()
+      void tryPlay().then((played) => {
+        if (!played) waitForGesture()
+      })
+    }
+    window.addEventListener('pageshow', onPageShow)
+
     void tryPlay().then((played) => {
       if (!played) waitForGesture()
     })
@@ -57,6 +71,7 @@ export default function HeroVideo() {
     return () => {
       removeGestureListeners()
       document.removeEventListener('visibilitychange', onVisible)
+      window.removeEventListener('pageshow', onPageShow)
     }
   }, [])
 
