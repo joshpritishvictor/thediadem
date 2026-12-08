@@ -10,8 +10,8 @@ const linkClass = 'text-cream/70 transition-colors hover:text-gold-300'
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-teal-900 text-cream">
-      <div className="relative container-page grid gap-10 py-10 sm:grid-cols-2 lg:grid-cols-4">
-        <div>
+      <div className="relative container-page grid gap-10 py-10 max-sm:text-center sm:grid-cols-2 lg:grid-cols-4">
+        <div className="max-sm:flex max-sm:flex-col max-sm:items-center">
           <Logo light />
           <p className="mt-4 max-w-xs text-sm text-cream/60">{site.tagline}</p>
         </div>
@@ -60,13 +60,19 @@ export default function Footer() {
       </div>
 
       <div className="relative border-t border-cream/10">
-        <div className="container-page flex flex-wrap justify-between gap-4 py-4 text-xs text-cream/50 max-sm:pb-24">
+        <div className="container-page flex flex-wrap justify-between gap-4 py-4 text-xs text-cream/50 max-sm:flex-col max-sm:items-center max-sm:gap-3 max-sm:pb-24 max-sm:text-center">
           <p>
             &copy; {new Date().getFullYear()} {site.legalName}
           </p>
-          <div className="flex gap-6">
+          <div className="flex gap-6 max-sm:flex-col max-sm:items-center max-sm:gap-3">
             {legalLinks.map(({ to, label }) => (
-              <Link key={to} to={to} className="hover:text-cream">
+              <Link
+                key={to}
+                to={to}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-cream"
+              >
                 {label}
               </Link>
             ))}

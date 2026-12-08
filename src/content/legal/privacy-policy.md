@@ -2,141 +2,52 @@
 title: 'Privacy Policy'
 ---
 
-This Privacy Policy explains how Diadem Strategies Inc. (“we”, “us”, “our”), collects, uses, and protects your personal information in accordance with the Personal Information Protection and Electronic Documents Act (PIPEDA) and Alberta’s Personal Information Protection Act (PIPA). Diadem operates as a client access, coordination, and referral platform connecting individuals and corporations with independent licensed professionals. This policy governs all information collected through our platform, website, and communications.
+*Effective December 7, 2026*
 
-## 1\. Who We Are
+**Diadem Strategies Inc.**, operating as **The Diadem**, respects your privacy. This policy explains how we handle your personal information under Alberta’s *Personal Information Protection Act*, the federal *Personal Information Protection and Electronic Documents Act* and Canada’s Anti-Spam Legislation.
 
-Diadem Strategies Inc. is a client access, coordination, and administrative platform incorporated in Alberta, Canada. Diadem does not directly provide financial planning, accounting, insurance brokering, or legal services. Rather, we operate as an intake, coordination, and referral platform that connects individuals and corporations with independent, licensed professionals across those regulated disciplines.
+## 1\. What we collect
 
-All financial planning, tax strategy, accounting, corporate insurance, and legal services accessed through the Diadem platform are delivered by independent, appropriately licensed third-party professionals. Diadem Strategies Inc. is responsible solely for client intake, coordination, administration, and facilitation of those professional relationships.
+Your name and contact details, information about your business and financial situation that you choose to share, booking and billing details, call recordings and chat messages, and basic website usage data collected through cookies.
 
-**Registered Name:** Diadem Strategies Inc.  
-**Location:** Calgary, Alberta, Canada  
-**Website:** www.thediadem.ca  
-**Email:** contact@thediadem.ca  
-**Phone:** +1 587-316-1691
+## 2\. How we use it
 
-## 2\. Information We Collect
+To respond to you, schedule and hold your consultations, match you with suitable independent professionals, provide our services, send appointment messages, send marketing with your consent, and meet our legal obligations.
 
-We may collect the following types of personal information:
+## 3\. Sharing
 
-### Information You Provide Directly
+We share your information with independent professionals **only with your consent**, which we ask for during your discovery call, and only what they need to serve you. We also use service providers to run our systems, who may use your information only on our behalf, and we disclose information where the law requires. We do not sell your personal information.
 
-- Full name
-- Email address
-- Phone number
-- Business name and corporate details
-- Financial information relevant to your inquiry
-- Any other information you choose to share with us
+The professionals in our network pay The Diadem for our services.
 
-### Information Collected Automatically
+## 4\. Storage outside Canada
 
-- IP address and browser type
-- Pages visited and time spent on our website
-- Referring website or search terms
-- Device type and operating system
+Some of our service providers store information outside Canada, mainly in the United States, where it is subject to local laws. Our Privacy Officer can answer questions about this.
 
-### Information Collected During Calls
+## 5\. Calls, chat and AI
 
-- Call recordings (you will be notified before any recording begins)
-- Information provided verbally during consultations
-- Notes and summaries generated from AI-assisted call handling
+Calls may be recorded; we tell you when they are. Our phone line and website chat may be answered by an AI assistant, which identifies itself and does not give advice. You can ask for a person at any time.
 
-## 3\. How We Use Your Information
+## 6\. Text messages
 
-We use your personal information to:
+If you agree to receive texts, we send messages about your enquiry and appointments. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. We do not share mobile numbers or text opt-in data with third parties for marketing purposes.
 
-- Respond to your inquiries and provide the services you request
-- Schedule and conduct consultations and meetings
-- Send you relevant information about our services
-- Process payments and maintain financial records
-- Comply with legal and regulatory obligations
-- Improve our website, services, and client experience
-- Send you marketing communications (with your consent)
-- Maintain our CRM and business operations
+## 7\. Your choices and rights
 
-## 4\. Legal Basis for Processing
+You may withdraw consent, unsubscribe from marketing emails, and ask to access or correct your personal information at any time by contacting us. You may also contact the Office of the Information and Privacy Commissioner of Alberta.
 
-We collect and process your personal information on the following grounds:
+## 8\. Security and retention
 
-- **Consent**: where you have given us explicit permission
-- **Contract**: where processing is necessary to provide our services
-- **Legal obligation**: where we are required by law
-- **Legitimate interests**: where we have a valid business reason that does not override your rights
+We protect your information with reasonable safeguards and keep it only as long as needed or required by law.
 
-## 5\. How We Share Your Information
+## 9\. Changes
 
-We do not sell your personal information. We may share your information with:
+We may update this policy and will post the current version here.
 
-- **Independent licensed professionals**: where you have requested or consented to a referral, we may share your contact information and intake details with independent, licensed accountants, financial advisors, insurance agents, or lawyers for the sole purpose of evaluating service compatibility and coordinating the requested professional referral. This sharing occurs only to the extent necessary to facilitate your requested service connection and in accordance with your consent under PIPEDA and Alberta’s PIPA.
-- **Technology providers**: including CRM, email, and communication platforms (such as GoHighLevel, Google Workspace) under strict data processing agreements that prohibit secondary use of your data
-- **Regulatory bodies**: where required by law or professional obligation
-- **Legal authorities**: where required by court order or applicable law
+## 10\. Contact
 
-All third parties with whom we share data are contractually required to handle your information securely and in accordance with applicable Canadian privacy laws. We do not share your information with independent professionals for any purpose beyond evaluating and coordinating your requested service referral without your explicit consent.
-
-## 6\. Call Recording Notice
-
-Calls to and from Diadem may be recorded for quality assurance, training, and compliance purposes. You will be informed at the start of any recorded call. Call recordings are stored securely and accessed only by authorised personnel. Recordings are retained for a maximum of 12 months unless required longer for legal or regulatory purposes.
-
-## 7\. AI-Assisted Communication
-
-We use AI-assisted tools to handle initial call and chat inquiries on our behalf. These tools operate under our supervision and instruction. Any information collected by our AI assistant (Diana) is stored in our secure CRM system and handled in accordance with this Privacy Policy. Our AI will always identify itself as a virtual assistant and will not misrepresent itself as a human.
-
-## 8\. Data Retention
-
-We retain your personal information for as long as necessary to:
-
-- Provide you with ongoing services
-- Comply with legal and regulatory requirements
-- Resolve disputes and enforce our agreements
-
-When your information is no longer needed, we securely delete or anonymise it.
-
-## 9\. Your Rights
-
-Under PIPEDA and PIPA, you have the right to:
-
-- **Access**: request a copy of the personal information we hold about you
-- **Correction**: request correction of inaccurate or incomplete information
-- **Withdrawal of consent**: withdraw consent to processing at any time
-- **Complaint**: file a complaint with the Office of the Privacy Commissioner of Canada
-
-To exercise any of these rights, please contact us at contact@thediadem.ca.
-
-## 10\. Marketing Communications
-
-In compliance with Canada’s Anti-Spam Legislation (CASL), we will only send you commercial electronic messages with your express or implied consent. Every marketing email we send includes an unsubscribe option. You may withdraw your consent at any time by contacting us or clicking unsubscribe.
-
-## 11\. Text Messaging
-
-If you provide your mobile number and consent to receive text messages, we use it only to contact you about your enquiry and appointments. We do not sell or share mobile numbers or text-message consent with third parties or affiliates for marketing purposes. Reply STOP to opt out or HELP for help at any time.
-
-## 12\. Cookies and Website Tracking
-
-Our website uses cookies and similar tracking technologies to improve your browsing experience and analyse website traffic. You may adjust your browser settings to refuse cookies, although this may affect certain functionality of our website.
-
-## 13\. Security
-
-We implement appropriate technical and organisational measures to protect your personal information against unauthorised access, alteration, disclosure, or destruction. These measures include encrypted data storage, secure communication protocols, and restricted access controls.
-
-## 14\. Children’s Privacy
-
-Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from minors. If you believe we have inadvertently collected information from a minor, please contact us immediately.
-
-## 15\. Changes to This Policy
-
-We may update this Privacy Policy from time to time. We will notify you of significant changes by posting the updated policy on our website with a new effective date. We encourage you to review this policy periodically.
-
-## 16\. Contact Us
-
-### Privacy Officer, Diadem
-
-If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
-
-**Diadem Strategies Inc.**  
-Calgary, Alberta, Canada
+**Privacy Officer, The Diadem**  
+Diadem Strategies Inc., Calgary, Alberta
 
 📧 [contact@thediadem.ca](mailto:contact@thediadem.ca)  
-📞 [+1 587-316-1691](tel:+15873161691)  
-🌐 [www.thediadem.ca](https://www.thediadem.ca)
+📞 [1-587-316-1691](tel:+15873161691)
